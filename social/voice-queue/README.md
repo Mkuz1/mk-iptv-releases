@@ -7,3 +7,12 @@ Reel voice-overs are made on the Mac mini (Mohamad, 19 Dec 2026), because cloud 
 3. The session decodes it to `<name>.voice.wav` and mixes it with `VOICE_WAV_DIR=dir node scripts/reel/redo.cjs list.json out` (mkstaff).
 
 Set up once on the Mac mini: `bash _mac/install.sh`.
+
+## Cloud fallback (since 26 Dec 2026)
+If the Mac mini has not answered within 10 minutes (it stopped answering after 25 Dec 10:04 UTC), make the voice in the cloud session instead, so no Reel goes out without a voice:
+
+    pip install piper-tts
+    curl -sL -o v.tgz https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-en-us-lessac-medium.tar.gz && tar xzf v.tgz
+    echo "<text>" | python3 -m piper -m en-us-lessac-medium.onnx -f <dir>/<name>.voice.wav --sentence-silence 0.3
+
+Then mix as usual (VOICE_WAV_DIR=<dir>). Lessac (public domain) is a different voice from Joe; Joe's model is on Hugging Face, which cloud sessions can't reach.
