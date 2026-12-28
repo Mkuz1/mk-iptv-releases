@@ -1,0 +1,9 @@
+{ "format": "9x16", "lang": "en", "voice": { "engine": "elevenlabs", "lang": "en", "sample": "voice-b" }, "sound": { "app": "mk-draw" },
+  "app": { "name": "MK Draw", "icon": "github:MK-DRAW-APP/store/play/icon-512.png", "url": "mkdraw.pages.dev" },
+  "scenes": [
+    { "type": "host", "say": "Still taking notes on paper? Here is a notebook that feels just like it." },
+    { "type": "phone", "shot": "draw28-06.png", "say": "Fifteen pens, from pencil to watercolour, that feel like real paper.", "tap": { "x": 0.5, "y": 0.45 } },
+    { "type": "phone", "shot": "draw28-04.png", "say": "Write by hand, and MK Draw turns it into text, right on your device.", "tap": { "x": 0.4, "y": 0.3 } },
+    { "type": "phone", "shot": "draw28-05.png", "say": "Lasso any part to move it or change its colour, without starting over.", "tap": { "x": 0.45, "y": 0.45 } },
+    { "type": "phone", "shot": "draw28-07.png", "say": "And dark mode keeps it easy on the eyes at night.", "tap": { "x": 0.5, "y": 0.35 } },
+    { "type": "outro", "title": "Free", "cta": "Android, iPhone and iPad", "seconds": 2.6 } ] }
