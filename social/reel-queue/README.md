@@ -1,6 +1,6 @@
 # Reel queue (Mac mini): posts with the cartoon Richard
 
-Since 28 Dec 2026 (Mohamad) the official cartoon Richard is in every post of every app, except Mushaf and Islamic Azkar (not decided yet). He is drawn on the Mac mini, free, with no credits.
+Since 28 Dec 2026 (Mohamad) the official cartoon Richard is in every post of every app. In Mushaf and Islamic Azkar he wears the white kandura and ghutra (approved 28 Dec 2026), picked from the app name, so always give the real app name; he never recites Quran, hadith or dua. He is drawn on the Mac mini, free, with no credits.
 
 1. Push `<name>.json` here (small letters, digits, `-`), with any screenshots next to it. A screenshot or icon is `"github:REPO/path.png"` or the file name of a picture in this folder.
 2. Within about 3 to 6 minutes the Mac mini pushes back `<name>.mp4` (finished Reel: voice, captions, natural sound) or `<name>-1.jpg`, `<name>-2.jpg` (photo post, 1080x1350). If it fails: `<name>.error.txt`; delete that file to try again.
