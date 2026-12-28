@@ -36,3 +36,15 @@ done
 if [ ${#made[@]} -gt 0 ]; then
   git add "${made[@]}" && git commit -q -m "Voice-overs made on the Mac mini: ${#made[@]}" && git push -q origin "HEAD:$BRANCH" && echo "$(ts) pushed ${#made[@]}"
 fi
+
+# Reels and photo posts with the cartoon Richard (Mohamad, 28 Dec 2026): jobs in social/reel-queue/, see its README.
+RQ=social/reel-queue
+MAKE="$HOME/MKVideo/mk-publish/video/runner/reel-queue.mjs"
+export PATH="$HOME/.local/bin:$PATH"
+if [ -d "$RQ" ] && [ -f "$MAKE" ]; then
+  out=$(node "$MAKE" "$RQ") || echo "$(ts) reel queue failed"
+  if [ -n "$out" ]; then
+    echo "$(ts) reel queue made: $(echo "$out" | tr '\n' ' ')"
+    git add "$RQ" && git commit -q -m "Cartoon Richard posts made on the Mac mini" && git push -q origin "HEAD:$BRANCH" && echo "$(ts) reel queue pushed"
+  fi
+fi
