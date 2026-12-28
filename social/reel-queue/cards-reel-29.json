@@ -1,0 +1,9 @@
+{ "format": "9x16", "lang": "en", "voice": { "engine": "elevenlabs", "lang": "en", "sample": "voice-b" }, "sound": { "app": "mk-cards" },
+  "app": { "name": "MK Cards", "icon": "github:mk-cards/web/public/icons/icon-512.png", "url": "mkcards.pages.dev" },
+  "scenes": [
+    { "type": "host", "say": "Still handing out paper business cards? Put yours in one QR code." },
+    { "type": "phone", "shot": "github:mk-cards/docs/screenshots/02-editor.png", "say": "Type your name, title and contacts once, and pick your colours.", "tap": { "x": 0.5, "y": 0.4 } },
+    { "type": "phone", "shot": "github:mk-cards/docs/screenshots/03-share.png", "say": "Share it by QR code or link. The other person needs no app.", "tap": { "x": 0.5, "y": 0.45 } },
+    { "type": "phone", "shot": "github:mk-cards/docs/screenshots/05-exchange-dark.png", "say": "They can send their details straight back to you.", "tap": { "x": 0.5, "y": 0.6 } },
+    { "type": "phone", "shot": "github:mk-cards/docs/screenshots/06-inbox.png", "say": "And every contact you collect waits in your inbox.", "tap": { "x": 0.5, "y": 0.35 } },
+    { "type": "outro", "title": "Free", "cta": "Web, Android and iPhone", "seconds": 2.6 } ] }
