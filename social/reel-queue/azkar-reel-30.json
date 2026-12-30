@@ -1,0 +1,9 @@
+{ "format": "9x16", "lang": "en", "voice": { "engine": "elevenlabs", "lang": "en", "sample": "voice-b" }, "sound": { "app": "islamic-azkar" },
+  "app": { "name": "Islamic Azkar", "icon": "github:islamic-azkar/store/icon_512.png", "url": "islamicazkar.net" },
+  "scenes": [
+    { "type": "host", "say": "Busy days back after the break? Keep your morning and evening azkar with you." },
+    { "type": "phone", "shot": "az30-home.png", "say": "Islamic Azkar shows what fits right now, with the next prayer on top.", "tap": { "x": 0.3, "y": 0.45 } },
+    { "type": "phone", "shot": "az30-tasbih.png", "say": "Count every dhikr with one tap on the tasbih.", "tap": { "x": 0.5, "y": 0.4 } },
+    { "type": "phone", "shot": "az30-record.png", "say": "Your record shows every day you kept it up.", "tap": { "x": 0.5, "y": 0.55 } },
+    { "type": "phone", "shot": "az30-widgets.png", "say": "And widgets keep prayer times on your home screen.", "tap": { "x": 0.7, "y": 0.45 } },
+    { "type": "outro", "title": "Free", "cta": "No ads, no account", "seconds": 2.6 } ] }
