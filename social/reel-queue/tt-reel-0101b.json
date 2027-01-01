@@ -1,0 +1,8 @@
+{ "format": "9x16", "lang": "en", "voice": { "engine": "elevenlabs", "lang": "en", "sample": "voice-b" }, "sound": { "app": "mk-timetables" },
+  "app": { "name": "MK Timetables", "icon": "github:MK-Timetables/build/icon.png", "url": "ttables.pages.dev" },
+  "scenes": [
+    { "type": "host", "say": "Term two starts soon. Is your school timetable ready?" },
+    { "type": "phone", "shot": "tt0101-generate.png", "say": "In MK Timetables, add your classes, teachers and rooms, then press Generate. Every lesson is placed with no clashes.", "tap": { "x": 0.5, "y": 0.45 } },
+    { "type": "phone", "shot": "tt0101-drag.png", "say": "Changed your mind? Drag any lesson and see clashes before you let go.", "tap": { "x": 0.55, "y": 0.35 } },
+    { "type": "phone", "shot": "tt0101-cover.png", "say": "Teacher away? Cover is found in seconds.", "tap": { "x": 0.4, "y": 0.5 } },
+    { "type": "outro", "title": "Free and offline", "cta": "Mac, Windows and Android", "seconds": 2.6 } ] }
