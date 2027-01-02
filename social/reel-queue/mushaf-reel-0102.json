@@ -1,0 +1,9 @@
+{ "format": "9x16", "lang": "en", "voice": { "engine": "elevenlabs", "lang": "en", "sample": "voice-b" }, "sound": { "app": "mushaf" },
+  "app": { "name": "Mushaf", "icon": "ms0102-icon.png", "url": "mushafapp.com" },
+  "scenes": [
+    { "type": "host", "say": "Ramadan is about five weeks away. Is your Quran plan ready?" },
+    { "type": "phone", "shot": "ms0102-2-recitation.png", "say": "In Mushaf, pick one of twenty-six reciters. Each verse lights up as it is read, and the page follows.", "tap": { "x": 0.5, "y": 0.45 } },
+    { "type": "phone", "shot": "ms0102-3-memorise.png", "say": "Memorising? Hide the verses and reveal them one word at a time.", "tap": { "x": 0.5, "y": 0.35 } },
+    { "type": "phone", "shot": "ms0102-6-plan.png", "say": "Then see which surahs you know, and what to revise today.", "tap": { "x": 0.5, "y": 0.4 } },
+    { "type": "phone", "shot": "ms0102-7-night.png", "say": "And night mode keeps it gentle on your eyes after Taraweeh.", "tap": { "x": 0.5, "y": 0.3 } },
+    { "type": "outro", "title": "Free", "cta": "No ads, no account", "seconds": 2.6 } ] }
